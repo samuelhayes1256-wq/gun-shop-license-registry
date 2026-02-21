@@ -1,0 +1,1 @@
+# gun-shop-license-registry
